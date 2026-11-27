@@ -4,7 +4,6 @@ document.getElementById('start-btn').addEventListener('click', () => {
   
   let concurrency = parseInt(concurrencyInput.value, 10) || 5;
   
-  // 💡 安全ガードの上限を50に変更
   if (concurrency < 1) concurrency = 1;
   if (concurrency > 50) concurrency = 50;
   
